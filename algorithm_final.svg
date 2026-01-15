@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" width="297mm" height="420mm" viewBox="0 0 29700 42000" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="29700" height="42000"/>
+  </clipPath>
+  <clipPath id="presentation_clip_path_shrink" clipPathUnits="userSpaceOnUse">
+   <rect x="29" y="42" width="29641" height="41916"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_1" horiz-adv-x="2048">
+   <font-face font-family="Hasklug Nerd Font embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="2024" descent="556"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="’" horiz-adv-x="353" d="M 502,717 C 684,811 795,979 795,1184 795,1339 719,1432 610,1432 522,1432 459,1366 459,1272 459,1186 518,1126 604,1126 623,1126 641,1131 657,1139 649,995 571,887 444,815 L 502,717 Z"/>
+   <glyph unicode="‘" horiz-adv-x="353" d="M 612,717 C 700,717 764,780 764,875 764,961 705,1022 621,1022 602,1022 584,1018 567,1010 575,1151 653,1260 778,1333 L 723,1432 C 539,1337 428,1167 428,963 428,809 506,717 612,717 Z"/>
+   <glyph unicode="}" horiz-adv-x="783" d="M 203,-311 L 328,-311 C 584,-311 705,-250 705,-39 705,111 686,219 686,356 686,436 741,514 983,516 L 983,623 C 741,625 686,702 686,782 686,911 705,1036 705,1178 705,1389 584,1450 328,1450 L 203,1450 203,1354 307,1354 C 516,1354 563,1300 563,1167 563,1051 551,924 551,797 551,664 594,598 735,573 L 735,565 C 594,541 551,475 551,342 551,203 563,96 563,-29 563,-162 516,-215 307,-215 L 203,-215 203,-311 Z"/>
+   <glyph unicode="{" horiz-adv-x="785" d="M 903,-311 L 1028,-311 1028,-215 922,-215 C 713,-215 668,-162 668,-29 668,96 680,203 680,342 680,475 635,541 494,565 L 494,573 C 635,598 680,664 680,797 680,924 668,1051 668,1167 668,1300 713,1354 922,1354 L 1028,1354 1028,1450 903,1450 C 645,1450 524,1389 524,1178 524,1036 543,911 543,782 543,702 487,625 246,623 L 246,516 C 487,514 543,436 543,356 543,219 524,111 524,-39 524,-250 645,-311 903,-311 Z"/>
+   <glyph unicode="z" horiz-adv-x="945" d="M 145,0 L 1087,0 1087,137 385,137 1069,905 1069,995 221,995 221,858 827,858 145,90 145,0 Z"/>
+   <glyph unicode="y" horiz-adv-x="1031" d="M 268,-428 C 494,-428 616,-279 690,-82 L 1128,995 969,995 752,444 C 719,354 680,250 645,156 L 637,156 C 596,252 553,356 514,444 L 270,995 100,995 565,-2 535,-76 C 485,-199 401,-289 262,-289 231,-289 199,-283 172,-274 L 137,-408 C 172,-420 221,-428 268,-428 Z"/>
+   <glyph unicode="x" horiz-adv-x="968" d="M 131,0 L 311,0 475,229 C 516,293 557,350 598,410 L 606,410 C 649,352 696,287 737,229 L 911,0 1096,0 715,502 1069,995 891,995 741,780 C 707,725 666,664 629,608 L 621,608 C 580,664 539,723 504,776 L 346,995 160,995 510,516 131,0 Z"/>
+   <glyph unicode="w" horiz-adv-x="1199" d="M 233,0 L 451,0 561,475 C 578,545 594,643 610,770 L 619,770 C 635,643 651,545 668,475 L 782,0 999,0 1212,995 1057,995 938,418 C 920,324 909,238 893,143 L 885,143 C 872,238 846,324 823,418 L 705,934 537,934 414,418 C 391,326 369,238 356,143 L 348,143 C 336,238 322,324 303,418 L 184,995 16,995 233,0 Z"/>
+   <glyph unicode="v" horiz-adv-x="1023" d="M 524,0 L 713,0 1124,995 963,995 733,430 C 692,330 659,231 625,137 L 616,137 C 582,231 545,330 504,430 L 274,995 104,995 524,0 Z"/>
+   <glyph unicode="u" horiz-adv-x="880" d="M 504,-25 C 657,-25 774,57 875,174 L 883,174 897,0 1034,0 1034,995 866,995 866,305 C 756,176 672,121 557,121 391,121 328,211 328,399 L 328,995 158,995 158,377 C 158,115 266,-25 504,-25 Z"/>
+   <glyph unicode="t" horiz-adv-x="980" d="M 807,-25 C 932,-25 1028,2 1118,35 L 1081,158 C 1010,131 936,113 842,113 649,113 590,207 590,385 L 590,858 1079,858 1079,995 590,995 590,1315 451,1315 428,995 141,985 141,858 422,858 422,387 C 422,141 516,-25 807,-25 Z"/>
+   <glyph unicode="s" horiz-adv-x="935" d="M 635,-25 C 920,-25 1077,111 1077,272 1077,424 997,508 666,580 463,623 377,659 377,745 377,821 436,889 606,889 733,889 848,848 940,784 L 1022,893 C 924,961 772,1020 621,1020 348,1020 207,897 207,737 207,588 338,500 596,446 866,391 907,338 907,262 907,178 823,107 655,107 471,107 338,160 223,242 L 145,131 C 266,47 440,-25 635,-25 Z"/>
+   <glyph unicode="r" horiz-adv-x="804" d="M 299,0 L 467,0 467,584 C 586,791 727,868 877,868 954,868 991,858 1061,834 L 1100,979 C 1038,1010 977,1020 903,1020 719,1020 563,920 459,760 L 453,760 438,995 299,995 299,0 Z"/>
+   <glyph unicode="q" horiz-adv-x="918" d="M 870,-420 L 1038,-420 1038,995 903,995 889,885 883,885 C 788,973 696,1020 575,1020 340,1020 123,819 123,496 123,164 295,-25 553,-25 676,-25 791,43 872,127 L 879,127 870,-57 870,-420 Z M 590,117 C 406,117 297,260 297,498 297,725 436,879 608,879 694,879 780,846 870,762 L 870,266 C 782,168 688,117 590,117 Z"/>
+   <glyph unicode="p" horiz-adv-x="919" d="M 190,-420 L 358,-420 358,-84 350,104 356,104 C 444,23 561,-25 653,-25 893,-25 1106,174 1106,512 1106,821 963,1020 694,1020 571,1020 442,956 350,868 L 344,868 330,995 190,995 190,-420 Z M 625,117 C 557,117 453,150 358,233 L 358,729 C 461,831 563,879 651,879 850,879 932,731 932,512 932,266 803,117 625,117 Z"/>
+   <glyph unicode="o" horiz-adv-x="986" d="M 614,-25 C 877,-25 1106,166 1106,496 1106,829 877,1020 614,1020 352,1020 123,829 123,496 123,166 352,-25 614,-25 Z M 614,115 C 424,115 297,268 297,496 297,725 424,881 614,881 805,881 932,725 932,496 932,268 805,115 614,115 Z"/>
+   <glyph unicode="n" horiz-adv-x="884" d="M 190,0 L 358,0 358,694 C 475,815 555,875 674,875 838,875 903,784 903,596 L 903,0 1071,0 1071,619 C 1071,881 963,1020 727,1020 571,1020 457,936 352,825 L 344,825 330,995 190,995 190,0 Z"/>
+   <glyph unicode="m" horiz-adv-x="1028" d="M 119,0 L 287,0 287,721 C 336,823 381,875 451,875 524,875 553,815 553,700 L 553,0 709,0 709,721 C 762,823 799,875 868,875 942,875 975,815 975,700 L 975,0 1143,0 1143,713 C 1143,911 1061,1020 922,1020 807,1020 745,954 688,848 659,963 598,1020 500,1020 385,1020 324,956 272,864 L 268,864 254,995 119,995 119,0 Z"/>
+   <glyph unicode="l" horiz-adv-x="952" d="M 834,-25 C 942,-25 1008,-4 1100,35 L 1057,160 C 989,129 928,115 870,115 752,115 674,176 674,322 L 674,1458 152,1458 152,1321 506,1321 506,334 C 506,98 623,-25 834,-25 Z"/>
+   <glyph unicode="i" horiz-adv-x="666" d="M 647,0 L 815,0 815,995 184,995 184,858 647,858 647,0 Z M 713,1204 C 788,1204 848,1255 848,1335 848,1413 788,1466 713,1466 637,1466 578,1413 578,1335 578,1255 637,1204 713,1204 Z"/>
+   <glyph unicode="h" horiz-adv-x="884" d="M 190,0 L 358,0 358,694 C 475,815 555,875 674,875 838,875 903,784 903,596 L 903,0 1071,0 1071,619 C 1071,881 963,1020 727,1020 571,1020 457,936 354,825 L 348,825 358,1061 358,1458 190,1458 190,0 Z"/>
+   <glyph unicode="g" horiz-adv-x="1015" d="M 606,-459 C 944,-459 1159,-297 1159,-111 1159,57 1036,123 780,123 L 557,123 C 426,123 350,160 350,238 350,285 379,322 428,352 483,328 545,315 596,315 811,315 981,444 981,657 981,737 942,811 897,858 L 1155,858 1155,995 743,995 C 700,1012 653,1020 596,1020 385,1020 205,881 205,664 205,545 260,457 328,406 L 328,397 C 252,346 209,274 209,211 209,127 258,76 311,47 L 311,39 C 205,-23 147,-102 147,-182 147,-358 315,-459 606,-459 Z M 596,428 C 471,428 367,520 367,664 367,803 471,897 596,897 723,897 825,803 825,664 825,520 723,428 596,428 Z M 619,-336 C 406,-336 293,-270 293,-166 293,-109 326,-51 420,0 463,-12 514,-16 571,-16 L 766,-16 C 918,-16 993,-43 993,-137 993,-240 850,-336 619,-336 Z"/>
+   <glyph unicode="f" horiz-adv-x="976" d="M 496,0 L 662,0 662,858 1079,858 1079,995 662,995 662,1085 C 662,1247 735,1346 913,1346 999,1346 1063,1335 1145,1298 L 1184,1425 C 1090,1464 995,1483 897,1483 623,1483 496,1323 496,1079 L 496,995 211,985 211,858 496,858 496,0 Z"/>
+   <glyph unicode="e" horiz-adv-x="966" d="M 651,887 C 821,887 934,786 948,582 L 313,582 C 344,778 487,887 651,887 Z M 676,-25 C 836,-25 963,29 1061,94 L 999,205 C 909,147 815,111 696,111 489,111 330,225 309,451 L 1094,451 C 1098,477 1102,514 1102,553 1102,834 934,1020 647,1020 381,1020 139,823 139,500 139,168 377,-25 676,-25 Z"/>
+   <glyph unicode="d" horiz-adv-x="918" d="M 555,-25 C 678,-25 797,47 879,131 L 885,131 899,0 1038,0 1038,1458 870,1458 870,1075 879,891 872,891 C 786,973 694,1020 575,1020 340,1020 123,819 123,496 123,164 295,-25 555,-25 Z M 590,117 C 406,117 297,260 297,498 297,725 436,879 608,879 694,879 780,846 870,762 L 870,266 C 782,168 688,117 590,117 Z"/>
+   <glyph unicode="c" horiz-adv-x="943" d="M 709,-25 C 856,-25 993,33 1104,131 L 1028,240 C 946,170 844,115 721,115 492,115 338,268 338,496 338,725 496,881 725,881 829,881 915,838 997,766 L 1081,875 C 999,954 881,1020 719,1020 418,1020 164,829 164,496 164,166 397,-25 709,-25 Z"/>
+   <glyph unicode="b" horiz-adv-x="919" d="M 655,-25 C 893,-25 1106,174 1106,514 1106,821 961,1020 692,1020 575,1020 449,961 358,868 L 352,868 358,1061 358,1458 190,1458 190,0 326,0 340,111 346,111 C 440,27 559,-25 655,-25 Z M 629,117 C 557,117 453,150 358,233 L 358,729 C 461,831 563,879 651,879 850,879 932,731 932,512 932,266 803,117 629,117 Z"/>
+   <glyph unicode="a" horiz-adv-x="892" d="M 504,-25 C 645,-25 786,49 897,135 L 903,135 918,0 1055,0 1055,610 C 1055,858 924,1020 651,1020 477,1020 309,942 209,877 L 274,762 C 367,819 494,881 623,881 815,881 883,766 887,631 373,590 166,481 166,258 166,80 317,-25 504,-25 Z M 549,111 C 434,111 330,158 330,270 330,401 461,485 887,520 L 887,258 C 774,164 662,111 549,111 Z"/>
+   <glyph unicode="_" horiz-adv-x="986" d="M 123,-287 L 1106,-287 1106,-141 123,-141 123,-287 Z"/>
+   <glyph unicode="\" horiz-adv-x="826" d="M 875,-328 L 1026,-328 354,1454 203,1454 875,-328 Z"/>
+   <glyph unicode="U" horiz-adv-x="909" d="M 616,-25 C 879,-25 1067,123 1067,508 L 1067,1343 901,1343 901,504 C 901,225 778,125 616,125 455,125 334,225 334,504 L 334,1343 162,1343 162,508 C 162,123 352,-25 616,-25 Z"/>
+   <glyph unicode="S" horiz-adv-x="966" d="M 625,-25 C 920,-25 1100,145 1100,358 1100,557 969,649 803,717 L 614,799 C 500,846 375,893 375,1022 375,1143 479,1219 635,1219 774,1219 877,1169 965,1092 L 1055,1202 C 956,1300 809,1368 641,1368 385,1368 201,1217 201,1012 201,815 356,719 492,666 L 684,582 C 821,522 926,481 926,338 926,213 817,125 633,125 479,125 340,193 240,293 L 137,174 C 258,53 428,-25 625,-25 Z"/>
+   <glyph unicode="R" horiz-adv-x="930" d="M 205,0 L 375,0 375,567 614,567 938,0 1133,0 791,586 C 973,633 1092,758 1092,967 1092,1245 895,1343 623,1343 L 205,1343 205,0 Z M 375,707 L 375,1206 598,1206 C 807,1206 922,1143 922,967 922,793 807,707 598,707 L 375,707 Z"/>
+   <glyph unicode="O" horiz-adv-x="1035" d="M 614,-25 C 918,-25 1131,238 1131,678 1131,1112 918,1368 614,1368 311,1368 98,1112 98,678 98,238 311,-25 614,-25 Z M 614,125 C 410,125 274,334 274,678 274,1016 410,1219 614,1219 819,1219 954,1016 954,678 954,334 819,125 614,125 Z"/>
+   <glyph unicode="N" horiz-adv-x="896" d="M 168,0 L 332,0 332,702 C 332,842 315,985 309,1122 L 313,1122 442,844 872,0 1061,0 1061,1343 897,1343 897,647 C 897,506 913,354 920,221 L 915,221 786,500 356,1343 168,1343 168,0 Z"/>
+   <glyph unicode="M" horiz-adv-x="937" d="M 147,0 L 307,0 307,672 C 307,803 291,1032 279,1147 L 283,1147 360,885 549,356 672,356 864,885 940,1147 946,1147 C 938,1032 918,803 918,672 L 918,0 1081,0 1081,1343 872,1343 682,770 619,553 610,553 545,770 356,1343 147,1343 147,0 Z"/>
+   <glyph unicode="L" horiz-adv-x="837" d="M 274,0 L 1108,0 1108,145 442,145 442,1343 274,1343 274,0 Z"/>
+   <glyph unicode="J" horiz-adv-x="846" d="M 565,-25 C 899,-25 1010,180 1010,430 L 1010,1346 276,1346 276,1202 840,1202 840,444 C 840,223 754,125 561,125 457,125 348,182 272,303 L 166,199 C 258,45 416,-25 565,-25 Z"/>
+   <glyph unicode="I" horiz-adv-x="843" d="M 195,0 L 1034,0 1034,145 700,145 700,1200 1034,1200 1034,1343 195,1343 195,1200 528,1200 528,145 195,145 195,0 Z"/>
+   <glyph unicode="F" horiz-adv-x="829" d="M 272,0 L 444,0 444,602 997,602 997,745 444,745 444,1200 1098,1200 1098,1343 272,1343 272,0 Z"/>
+   <glyph unicode="E" horiz-adv-x="855" d="M 233,0 L 1085,0 1085,145 406,145 406,633 963,633 963,778 406,778 406,1200 1065,1200 1065,1343 233,1343 233,0 Z"/>
+   <glyph unicode="D" horiz-adv-x="957" d="M 178,0 L 518,0 C 913,0 1133,250 1133,678 1133,1104 913,1343 510,1343 L 178,1343 178,0 Z M 348,139 L 348,1204 498,1204 C 805,1204 956,1016 956,678 956,338 805,139 498,139 L 348,139 Z"/>
+   <glyph unicode="?" horiz-adv-x="761" d="M 496,475 L 645,475 C 608,741 981,799 981,1077 981,1272 827,1397 600,1397 442,1397 315,1327 223,1231 L 324,1139 C 397,1212 485,1257 590,1257 739,1257 815,1171 815,1059 815,850 446,768 496,475 Z M 586,-25 C 668,-25 735,37 735,135 735,231 668,291 586,291 504,291 436,231 436,135 436,37 504,-25 586,-25 Z"/>
+   <glyph unicode="=" horiz-adv-x="884" d="M 174,831 L 1055,831 1055,958 174,958 174,831 Z M 174,393 L 1055,393 1055,520 174,520 174,393 Z"/>
+   <glyph unicode=";" horiz-adv-x="411" d="M 614,709 C 707,709 780,778 780,881 780,985 707,1055 614,1055 522,1055 449,985 449,881 449,778 522,709 614,709 Z M 451,-436 C 676,-352 811,-184 811,55 811,215 748,317 627,317 539,317 463,262 463,162 463,59 535,8 623,8 635,8 649,8 662,12 655,-150 571,-254 403,-330 L 451,-436 Z"/>
+   <glyph unicode=":" horiz-adv-x="334" d="M 614,709 C 707,709 780,778 780,881 780,985 707,1055 614,1055 522,1055 449,985 449,881 449,778 522,709 614,709 Z M 614,-25 C 707,-25 780,45 780,147 780,252 707,322 614,322 522,322 449,252 449,147 449,45 522,-25 614,-25 Z"/>
+   <glyph unicode="1" horiz-adv-x="890" d="M 199,0 L 1085,0 1085,139 743,139 743,1307 619,1307 C 535,1262 436,1231 283,1210 L 283,1102 575,1102 575,139 199,139 199,0 Z"/>
+   <glyph unicode="0" horiz-adv-x="941" d="M 614,-25 C 905,-25 1083,223 1083,657 1083,1096 905,1331 614,1331 324,1331 145,1096 145,657 145,223 324,-25 614,-25 Z M 614,111 C 432,111 303,283 303,657 303,1034 432,1196 614,1196 797,1196 926,1034 926,657 926,283 797,111 614,111 Z M 614,535 C 682,535 741,586 741,672 741,756 682,807 614,807 547,807 487,756 487,672 487,586 547,535 614,535 Z"/>
+   <glyph unicode="." horiz-adv-x="334" d="M 614,-25 C 707,-25 780,45 780,147 780,252 707,322 614,322 522,322 449,252 449,147 449,45 522,-25 614,-25 Z"/>
+   <glyph unicode="-" horiz-adv-x="884" d="M 174,612 L 1055,612 1055,739 174,739 174,612 Z"/>
+   <glyph unicode="," horiz-adv-x="411" d="M 451,-436 C 676,-352 811,-184 811,55 811,215 748,317 627,317 539,317 463,262 463,162 463,59 535,8 623,8 635,8 649,8 662,12 655,-150 571,-254 403,-330 L 451,-436 Z"/>
+   <glyph unicode="+" horiz-adv-x="884" d="M 547,213 L 682,213 682,612 1055,612 1055,739 682,739 682,1139 547,1139 547,739 174,739 174,612 547,612 547,213 Z"/>
+   <glyph unicode="*" horiz-adv-x="888" d="M 369,227 L 614,553 860,227 946,289 725,627 1057,770 1024,864 682,752 664,1139 565,1139 547,752 205,864 172,770 504,627 283,289 369,227 Z"/>
+   <glyph unicode=" " horiz-adv-x="1230"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_2" horiz-adv-x="2048">
+   <font-face font-family="Hasklug Nerd Font embedded" units-per-em="2048" font-weight="bold" font-style="normal" ascent="2024" descent="556"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="z" horiz-adv-x="966" d="M 143,0 L 1106,0 1106,236 559,236 1092,856 1092,1016 207,1016 207,780 674,780 143,162 143,0 Z"/>
+   <glyph unicode="u" horiz-adv-x="951" d="M 457,-25 C 602,-25 709,43 799,145 L 807,145 829,0 1075,0 1075,1016 774,1016 774,348 C 705,258 651,231 575,231 463,231 428,293 428,428 L 428,1016 127,1016 127,389 C 127,133 225,-25 457,-25 Z"/>
+   <glyph unicode="t" horiz-adv-x="1029" d="M 795,-25 C 930,-25 1036,4 1126,31 L 1073,248 C 1012,227 948,211 872,211 723,211 657,270 657,424 L 657,780 1087,780 1087,1016 657,1016 657,1327 410,1327 371,1016 100,1004 100,780 356,780 356,422 C 356,156 471,-25 795,-25 Z"/>
+   <glyph unicode="s" horiz-adv-x="1001" d="M 606,-25 C 932,-25 1106,119 1106,303 1106,469 1020,557 707,629 535,668 471,680 471,737 471,784 518,817 612,817 725,817 842,782 944,721 L 1079,901 C 973,969 821,1040 639,1040 350,1040 172,911 172,723 172,565 283,465 559,406 758,363 809,342 809,285 809,236 758,199 647,199 502,199 363,242 238,319 L 109,131 C 238,45 424,-25 606,-25 Z"/>
+   <glyph unicode="r" horiz-adv-x="888" d="M 238,0 L 539,0 539,528 C 625,711 756,776 881,776 956,776 997,766 1061,748 L 1122,999 C 1063,1026 1016,1040 926,1040 764,1040 614,961 514,795 L 508,795 483,1016 238,1016 238,0 Z"/>
+   <glyph unicode="p" horiz-adv-x="988" d="M 147,-377 L 449,-377 449,-80 434,86 442,86 C 514,14 602,-25 692,-25 920,-25 1133,176 1133,524 1133,838 979,1040 725,1040 616,1040 504,987 422,913 L 416,913 393,1016 147,1016 147,-377 Z M 623,221 C 571,221 506,240 449,289 L 449,700 C 512,766 571,795 637,795 764,795 823,702 823,520 823,311 735,221 623,221 Z"/>
+   <glyph unicode="i" horiz-adv-x="749" d="M 569,0 L 870,0 870,1016 162,1016 162,780 569,780 569,0 Z M 707,1176 C 823,1176 907,1247 907,1358 907,1468 823,1546 707,1546 590,1546 506,1468 506,1358 506,1247 590,1176 707,1176 Z"/>
+   <glyph unicode="f" horiz-adv-x="1033" d="M 436,0 L 737,0 737,780 1087,780 1087,1016 737,1016 737,1044 C 737,1167 799,1223 928,1223 1006,1223 1077,1208 1141,1184 L 1198,1405 C 1112,1434 1008,1460 891,1460 573,1460 436,1276 436,1042 L 436,1016 168,1004 168,780 436,780 436,0 Z"/>
+   <glyph unicode="e" horiz-adv-x="1011" d="M 651,811 C 768,811 838,745 852,621 L 418,621 C 449,748 532,811 651,811 Z M 676,-25 C 811,-25 963,20 1079,94 L 979,276 C 889,229 809,205 717,205 551,205 442,270 414,418 L 1106,418 C 1110,442 1120,498 1120,553 1120,829 954,1040 641,1040 369,1040 113,842 113,508 113,170 358,-25 676,-25 Z"/>
+   <glyph unicode="b" horiz-adv-x="988" d="M 692,-25 C 920,-25 1133,176 1133,526 1133,838 977,1040 723,1040 625,1040 520,997 444,924 L 438,924 449,1083 449,1436 147,1436 147,0 383,0 408,111 416,111 C 500,23 598,-25 692,-25 Z M 625,221 C 571,221 506,240 449,289 L 449,700 C 512,766 571,795 637,795 764,795 823,702 823,520 823,311 735,221 625,221 Z"/>
+   <glyph unicode="_" horiz-adv-x="986" d="M 123,-336 L 1106,-336 1106,-111 123,-111 123,-336 Z"/>
+   <glyph unicode=" " horiz-adv-x="1230"/>
+  </font>
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id3 id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32 id33 id34 id35 id36 id37 id38 id39 id40 id41 id42 id43 id44 id45 id46 id47 id48 id49 id50 id51 id52 id53 id54 id55 id56 id57 id58 id59 id60 id61 id62 id63 id64 id65 id66 id67 id68 id69 id70 id71 id72 id73 id74 id75 id76 id77 id78 id79 id80 id81 id82 id83 id84"/>
+ </defs>
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template-57354" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template-10146" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10132" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10007" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template-10004" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template-9679" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template-8226" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template-8211" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+  <g id="bullet-char-template-61548" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 173,740 C 173,903 231,1043 346,1159 462,1274 601,1332 765,1332 928,1332 1067,1274 1183,1159 1299,1043 1357,903 1357,740 1357,577 1299,437 1183,322 1067,206 928,148 765,148 601,148 462,206 346,322 231,437 173,577 173,740 Z"/>
+  </g>
+ </defs>
+ <g>
+  <g id="id2" class="Master_Slide">
+   <g id="bg-id2" class="Background"/>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </g>
+ <g class="SlideGroup">
+  <g>
+   <g id="container-id1">
+    <g id="id1" class="Slide" clip-path="url(#presentation_clip_path)">
+     <g class="Page">
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id3">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5251" y="1384" width="2544" height="956"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 5887,1385 L 7793,1385 7157,2338 5252,2338 5887,1385 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 5887,1385 L 7793,1385 7157,2338 5252,2338 5887,1385 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6311" y="1986"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,128,0)" stroke="none" style="white-space: pre">fd</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id4">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4457" y="13215" width="4130" height="616"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,13829 L 4458,13829 4458,13216 8585,13216 8585,13829 6522,13829 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,13829 L 4458,13829 4458,13216 8585,13216 8585,13829 6522,13829 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5784" y="13647"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">read </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,128,0)" stroke="none" style="white-space: pre">fd</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id5">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4457" y="2971" width="4131" height="1591"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,2972 L 8586,3766 6522,4560 4458,3766 6522,2972 6522,2972 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,2972 L 8586,3766 6522,4560 4458,3766 6522,2972 6522,2972 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5995" y="3668"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Is </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,128,0)" stroke="none" style="white-space: pre">fd</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> </tspan></tspan><tspan class="TextPosition" x="5890" y="4113"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">valid?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id6">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="2336" width="302" height="639"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,2337 L 6523,2658"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6374,2662 L 6507,2961 6514,2969 6522,2973 6532,2969 6539,2962 6671,2662 6673,2658 6673,2656 6671,2649 6667,2643 6662,2639 6656,2638 6389,2639 6383,2640 6376,2644 6374,2650 6373,2656 6373,2658 6374,2662 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id7">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="4559" width="301" height="880"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,4560 L 6522,5123"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,5127 L 6506,5426 6513,5434 6521,5438 6531,5434 6538,5427 6671,5127 6672,5123 6672,5121 6671,5115 6667,5108 6662,5105 6656,5103 6388,5103 6382,5105 6376,5108 6373,5115 6372,5121 6372,5123 6373,5127 Z"/>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="TextShape">
+        <g id="id8">
+         <rect class="BoundingBox" stroke="none" fill="none" x="8550" y="13382" width="3033" height="697"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8800" y="13854"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">ls_gnl.ln_rd</tspan></tspan></tspan></text>
+        </g>
+       </g>
+       <g class="TextShape">
+        <g id="id9">
+         <rect class="BoundingBox" stroke="none" fill="none" x="8550" y="12879" width="3454" height="697"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8800" y="13351"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">ls_gnl.buff_rd</tspan></tspan></tspan></text>
+        </g>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id10">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4457" y="14442" width="4131" height="1697"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,14443 L 8586,15290 6522,16137 4458,15290 6522,14443 6522,14443 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,14443 L 8586,15290 6522,16137 4458,15290 6522,14443 6522,14443 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5784" y="15192"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Is read </tspan></tspan><tspan class="TextPosition" x="5890" y="15637"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">valid?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id11">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="13829" width="302" height="617"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,13830 L 6522,14129"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6374,14133 L 6507,14432 6514,14440 6522,14444 6532,14440 6539,14433 6671,14133 6672,14129 6672,14127 6671,14120 6667,14114 6662,14110 6656,14109 6389,14110 6383,14111 6376,14115 6374,14121 6372,14127 6372,14129 6374,14133 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id12">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="16136" width="301" height="1864"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,16137 L 6522,17684"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,17688 L 6506,17987 6513,17995 6521,17999 6531,17995 6538,17988 6671,17688 6672,17684 6672,17682 6671,17676 6667,17669 6662,17666 6656,17664 6388,17664 6382,17666 6376,17669 6373,17676 6372,17682 6372,17684 6373,17688 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id13">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11017" y="3671" width="2398" height="732"/>
+        <path fill="rgb(238,238,238)" stroke="none" d="M 11616,3672 L 13413,3672 12814,4401 11018,4401 11616,3672 Z"/>
+        <path fill="none" stroke="rgb(255,0,0)" d="M 11616,3672 L 13413,3672 12814,4401 11018,4401 11616,3672 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11794" y="4161"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(28,28,28)" stroke="none" style="white-space: pre">NULL</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id14">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8585" y="3766" width="2733" height="421"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 8586,3767 L 9802,3767 9802,4036 11002,4036"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 11006,4185 L 11305,4052 11313,4045 11317,4037 11313,4027 11306,4020 11006,3887 11002,3886 11000,3886 10994,3887 10987,3891 10984,3896 10982,3902 10982,4170 10984,4176 10987,4182 10994,4185 11000,4186 11002,4186 11006,4185 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id15">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4896" y="4480" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5146" y="4952"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id16">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8438" y="3118" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8688" y="3590"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id17">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8585" y="15289" width="5274" height="693"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 8586,15290 L 13708,15290 13708,15666"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13559,15670 L 13692,15969 13699,15977 13707,15981 13717,15977 13724,15970 13857,15670 13858,15666 13858,15664 13857,15658 13853,15651 13848,15648 13842,15646 13574,15646 13568,15648 13562,15651 13559,15658 13558,15664 13558,15666 13559,15670 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id18">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9065" y="14651" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9315" y="15123"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id19">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8467" y="15287" width="2611" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8717" y="15759"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">ln_rd = -1</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id20">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4457" y="17997" width="4131" height="1697"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,17998 L 8586,18845 6522,19692 4458,18845 6522,17998 6522,17998 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,17998 L 8586,18845 6522,19692 4458,18845 6522,17998 6522,17998 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5784" y="18747"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Is read </tspan></tspan><tspan class="TextPosition" x="6101" y="19192"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">EOF?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id21">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="19691" width="301" height="843"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,19692 L 6522,20218"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,20222 L 6506,20521 6513,20529 6521,20533 6531,20529 6538,20522 6671,20222 6672,20218 6672,20216 6671,20210 6667,20203 6662,20200 6656,20198 6388,20198 6382,20200 6376,20203 6373,20210 6372,20216 6372,20218 6373,20222 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id22">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8510" y="18738" width="2400" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8760" y="19210"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">ln_rd = 0</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id23">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4970" y="19602" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5220" y="20074"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id24">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3785" y="26507" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="4035" y="26979"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id25">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1540" y="25203" width="1843" height="9068"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 2042,34269 L 1541,34269 1541,25353 3067,25353"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 3071,25502 L 3370,25369 3378,25362 3382,25354 3378,25344 3371,25337 3071,25204 3067,25203 3065,25203 3059,25204 3052,25208 3049,25213 3047,25219 3047,25487 3049,25493 3052,25499 3059,25502 3065,25503 3067,25503 3071,25502 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id26">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9060" y="18178" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9310" y="18650"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id27">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9140" y="6732" width="3486" height="1172"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 9141,6733 L 12475,6733 12475,7588"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 12326,7592 L 12459,7891 12466,7899 12474,7903 12484,7899 12491,7892 12624,7592 12625,7588 12625,7586 12624,7580 12620,7573 12615,7570 12609,7568 12341,7568 12335,7570 12329,7573 12326,7580 12325,7586 12325,7588 12326,7592 Z"/>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="com.sun.star.drawing.CustomShape">
+        <g id="id28">
+         <rect class="BoundingBox" stroke="none" fill="none" x="16651" y="6263" width="8030" height="4973"/>
+         <path fill="rgb(221,221,221)" stroke="none" d="M 16652,6264 L 24679,6264 24679,11234 16652,11234 16652,6264 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" d="M 16652,6264 L 24679,6264 24679,11234 16652,11234 16652,6264 Z"/>
+         <path fill="none" stroke="rgb(0,0,0)" d="M 18223,6264 L 18223,11234"/>
+         <path fill="none" stroke="rgb(0,0,0)" d="M 16652,7237 L 24679,7237"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="7580"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">{</tspan></tspan><tspan class="TextPosition" x="18473" y="8025"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  int </tspan></tspan><tspan class="TextPosition" x="22283" y="8025"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,128,0)" stroke="none" style="white-space: pre">fd</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">;</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="8470"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">int </tspan></tspan><tspan class="TextPosition" x="22283" y="8470"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">len_rd</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">; </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="8915"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">char</tspan></tspan><tspan class="TextPosition" x="22283" y="8915"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,255,0)" stroke="none" style="white-space: pre">dlm</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">; </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="9360"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">char</tspan></tspan><tspan class="TextPosition" x="22283" y="9360"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">*buff_rd</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">; </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="9805"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">char</tspan></tspan><tspan class="TextPosition" x="22283" y="9805"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">*ovf</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">; </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="10250"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">char</tspan></tspan><tspan class="TextPosition" x="22283" y="10250"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">*str</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">; </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="10695"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">  </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">struct s_list</tspan></tspan><tspan class="TextPosition" x="22283" y="10695"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">*next;</tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="18473" y="11140"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">} </tspan></tspan><tspan class="TextPosition" x="22283" y="11140"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">t_str_prt;</tspan></tspan></tspan></text>
+        </g>
+       </g>
+       <g class="TextShape">
+        <g id="id29">
+         <rect class="BoundingBox" stroke="none" fill="none" x="18286" y="6558" width="4930" height="697"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="18536" y="7030"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">typedef struct s_list</tspan></tspan></tspan></text>
+        </g>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id30">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8652" y="7901" width="7646" height="1022"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 12475,8921 L 8653,8921 8653,7902 16296,7902 16296,8921 12475,8921 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12475,8921 L 8653,8921 8653,7902 16296,7902 16296,8921 12475,8921 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10894" y="8536"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Initialize </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">list</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id31">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3902" y="5437" width="5241" height="2594"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,5438 L 9141,6733 6522,8029 3903,6733 6522,5438 6522,5438 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,5438 L 9141,6733 6522,8029 3903,6733 6522,5438 6522,5438 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6100" y="6413"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Does </tspan></tspan><tspan class="TextPosition" x="5889" y="6858"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">ls_gnl</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> </tspan></tspan><tspan class="TextPosition" x="5889" y="7303"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">exist?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id32">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="8027" width="302" height="2444"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6523,8028 L 6522,10155"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,10159 L 6506,10458 6513,10466 6521,10470 6531,10466 6538,10459 6671,10159 6672,10155 6672,10153 6671,10147 6667,10140 6662,10137 6656,10135 6388,10135 6382,10136 6376,10140 6373,10147 6372,10153 6372,10155 6373,10159 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id33">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9523" y="5975" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="9773" y="6447"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id34">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1046" y="10469" width="10952" height="673"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,11140 L 1047,11140 1047,10470 11996,10470 11996,11140 6522,11140 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,11140 L 1047,11140 1047,10470 11996,10470 11996,11140 6522,11140 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="1357" y="10930"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Set </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">and </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">read buffer</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> equal to ‘\0’</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id35">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="8921" width="6105" height="1550"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12475,8922 L 12475,9696 6522,9696 6522,10155"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,10159 L 6506,10458 6513,10466 6521,10470 6531,10466 6538,10459 6671,10159 6672,10155 6672,10153 6671,10147 6667,10140 6662,10137 6656,10135 6388,10135 6382,10137 6376,10140 6373,10147 6372,10153 6372,10155 6373,10159 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id36">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1295" y="11897" width="10454" height="613"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,12508 L 1296,12508 1296,11898 11747,11898 11747,12508 6522,12508 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,12508 L 1296,12508 1296,11898 11747,11898 11747,12508 6522,12508 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2305" y="12328"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Join </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> with </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">read overflow</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id37">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="11139" width="301" height="760"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,11140 L 6522,11583"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,11587 L 6506,11886 6513,11894 6521,11898 6531,11894 6538,11887 6671,11587 6672,11583 6672,11581 6671,11575 6667,11568 6662,11565 6656,11563 6388,11563 6382,11565 6376,11568 6373,11575 6372,11581 6372,11583 6373,11587 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id38">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="12507" width="301" height="711"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,12508 L 6522,12902"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,12906 L 6506,13205 6513,13213 6521,13217 6531,13213 6538,13206 6671,12906 6672,12902 6672,12900 6671,12894 6667,12887 6662,12884 6656,12882 6388,12882 6382,12884 6376,12887 6373,12894 6372,12900 6372,12902 6373,12906 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id39">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4930" y="7966" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5180" y="8438"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id40">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4989" y="16411" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5239" y="16883"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id41">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2067" y="20532" width="8910" height="1167"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,21697 L 2068,21697 2068,20533 10975,20533 10975,21697 6522,21697 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,21697 L 2068,21697 2068,20533 10975,20533 10975,21697 6522,21697 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2411" y="21017"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">End terminate the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">read buffer string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> at </tspan></tspan><tspan class="TextPosition" x="3570" y="21462"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">read buffer length </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">position.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id42">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12198" y="17799" width="2398" height="732"/>
+        <path fill="rgb(238,238,238)" stroke="none" d="M 12797,17800 L 14594,17800 13995,18529 12199,18529 12797,17800 Z"/>
+        <path fill="none" stroke="rgb(255,0,0)" d="M 12797,17800 L 14594,17800 13995,18529 12199,18529 12797,17800 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12975" y="18289"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(28,28,28)" stroke="none" style="white-space: pre">NULL</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id43">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2097" y="22367" width="8851" height="660"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,23025 L 2098,23025 2098,22368 10946,22368 10946,23025 6522,23025 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,23025 L 2098,23025 2098,22368 10946,22368 10946,23025 6522,23025 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2517" y="22821"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Join </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> with </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">read buffer</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id44">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="21696" width="301" height="674"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,21697 L 6522,22054"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,22058 L 6506,22357 6513,22365 6521,22369 6531,22365 6538,22358 6671,22058 6672,22054 6672,22052 6671,22046 6667,22039 6662,22036 6656,22034 6388,22034 6382,22036 6376,22039 6373,22046 6372,22052 6372,22054 6373,22058 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id45">
+        <rect class="BoundingBox" stroke="none" fill="none" x="18523" y="26019" width="10028" height="660"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 23537,26677 L 18524,26677 18524,26020 28549,26020 28549,26677 23537,26677 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,26677 L 18524,26677 18524,26020 28549,26020 28549,26677 23537,26677 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="18793" y="26473"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">Read overflow</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> = </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">read overflow</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> + </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">return string</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id46">
+        <rect class="BoundingBox" stroke="none" fill="none" x="18611" y="27563" width="9852" height="1592"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 23537,29153 L 18612,29153 18612,27564 28461,27564 28461,29153 23537,29153 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,29153 L 18612,29153 18612,27564 28461,27564 28461,29153 23537,29153 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="19531" y="28261"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Set the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,255,0)" stroke="none" style="white-space: pre">delimiter</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> next position in the </tspan></tspan><tspan class="TextPosition" x="20480" y="28706"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> equal to ‘\0’</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id47">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3380" y="23752" width="6285" height="3201"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,23753 L 9663,25352 6522,26951 3381,25352 6522,23753 6522,23753 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,23753 L 9663,25352 6522,26951 3381,25352 6522,23753 6522,23753 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5678" y="24809"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Does the </tspan></tspan><tspan class="TextPosition" x="5678" y="25254"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response </tspan></tspan><tspan class="TextPosition" x="5257" y="25699"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">string </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">has a </tspan></tspan><tspan class="TextPosition" x="5468" y="26144"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,255,0)" stroke="none" style="white-space: pre">delimiter</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id48">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="23025" width="301" height="730"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,23026 L 6522,23439"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,23443 L 6506,23742 6513,23750 6521,23754 6531,23750 6538,23743 6671,23443 6672,23439 6672,23437 6671,23431 6667,23424 6662,23421 6656,23419 6388,23419 6382,23421 6376,23424 6373,23431 6372,23437 6372,23439 6373,23443 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id49">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10124" y="24688" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="10374" y="25160"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id50">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="26950" width="302" height="953"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6523,26951 L 6522,27587"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6374,27591 L 6506,27890 6513,27898 6521,27902 6531,27898 6538,27891 6671,27591 6672,27587 6672,27585 6671,27579 6667,27573 6662,27569 6656,27567 6389,27567 6382,27568 6376,27572 6374,27578 6372,27585 6372,27587 6374,27591 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id51">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6371" y="23025" width="302" height="730"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6531,23026 L 6521,23439"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6372,23440 L 6498,23741 6505,23750 6513,23754 6523,23751 6530,23743 6670,23447 6671,23443 6671,23440 6670,23434 6667,23428 6662,23424 6655,23423 6388,23416 6382,23417 6376,23421 6373,23427 6371,23433 6371,23436 6372,23440 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id52">
+        <rect class="BoundingBox" stroke="none" fill="none" x="23387" y="26677" width="301" height="889"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,26678 L 23537,27250"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 23388,27254 L 23521,27553 23528,27561 23536,27565 23546,27561 23553,27554 23686,27254 23687,27250 23687,27248 23686,27242 23682,27235 23677,27232 23671,27230 23403,27230 23397,27232 23391,27235 23388,27242 23387,27248 23387,27250 23388,27254 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id53">
+        <rect class="BoundingBox" stroke="none" fill="none" x="18611" y="29893" width="9852" height="2355"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 23537,32246 L 18612,32246 18612,29894 28461,29894 28461,32246 23537,32246 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,32246 L 18612,32246 18612,29894 28461,29894 28461,32246 23537,32246 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="19320" y="30527"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Memory copy the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">read overflow</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> content to </tspan></tspan><tspan class="TextPosition" x="18899" y="30972"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">itself.</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> From the the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,255,0)" stroke="none" style="white-space: pre">delimiter</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> position plus </tspan></tspan><tspan class="TextPosition" x="19637" y="31417"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">one in the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">, until the </tspan></tspan><tspan class="TextPosition" x="21429" y="31862"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> end.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id54">
+        <rect class="BoundingBox" stroke="none" fill="none" x="19082" y="33065" width="8910" height="660"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 23537,33723 L 19083,33723 19083,33066 27990,33066 27990,33723 23537,33723 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,33723 L 19083,33723 19083,33066 27990,33066 27990,33723 23537,33723 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="19425" y="33519"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">End terminate the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(191,0,65)" stroke="none" style="white-space: pre">read overflow</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> string.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id55">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10400" y="15979" width="6617" height="1022"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 13708,16999 L 10401,16999 10401,15980 17015,15980 17015,16999 13708,16999 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13708,16999 L 10401,16999 10401,15980 17015,15980 17015,16999 13708,16999 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11178" y="16392"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Free allocated memory in </tspan></tspan><tspan class="TextPosition" x="13076" y="16837"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">ls_gnl</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id56">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13550" y="16999" width="302" height="802"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13708,17000 L 13700,17485"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13551,17487 L 13679,17787 13686,17796 13694,17800 13704,17797 13711,17789 13849,17491 13850,17488 13850,17485 13849,17479 13845,17473 13840,17469 13834,17468 13567,17463 13561,17464 13554,17468 13551,17474 13550,17480 13550,17483 13551,17487 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id57">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8585" y="18844" width="5274" height="562"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 8586,18845 L 13708,18845 13708,19090"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13559,19094 L 13692,19393 13699,19401 13707,19405 13717,19401 13724,19394 13857,19094 13858,19090 13858,19088 13857,19082 13853,19075 13848,19072 13842,19070 13574,19070 13568,19072 13562,19075 13559,19082 13558,19088 13558,19090 13559,19094 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id58">
+        <rect class="BoundingBox" stroke="none" fill="none" x="12198" y="21223" width="2398" height="732"/>
+        <path fill="rgb(238,238,238)" stroke="none" d="M 12797,21224 L 14594,21224 13995,21953 12199,21953 12797,21224 Z"/>
+        <path fill="none" stroke="rgb(255,0,0)" d="M 12797,21224 L 14594,21224 13995,21953 12199,21953 12797,21224 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12975" y="21713"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(28,28,28)" stroke="none" style="white-space: pre">NULL</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id59">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10400" y="19403" width="6617" height="1022"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 13708,20423 L 10401,20423 10401,19404 17015,19404 17015,20423 13708,20423 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13708,20423 L 10401,20423 10401,19404 17015,19404 17015,20423 13708,20423 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11178" y="19816"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Free allocated memory in </tspan></tspan><tspan class="TextPosition" x="13076" y="20261"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">ls_gnl</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id60">
+        <rect class="BoundingBox" stroke="none" fill="none" x="13550" y="20423" width="302" height="802"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13708,20424 L 13700,20909"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13551,20911 L 13679,21211 13686,21220 13694,21224 13704,21221 13711,21213 13849,20915 13850,20912 13850,20909 13849,20903 13845,20897 13840,20893 13834,20892 13567,20887 13561,20888 13554,20892 13551,20898 13550,20904 13550,20907 13551,20911 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id61">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10400" y="15979" width="6617" height="1022"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 13708,16999 L 10401,16999 10401,15980 17015,15980 17015,16999 13708,16999 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13708,16999 L 10401,16999 10401,15980 17015,15980 17015,16999 13708,16999 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11178" y="16392"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Free allocated memory in </tspan></tspan><tspan class="TextPosition" x="13076" y="16837"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">ls_gnl</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id62">
+        <rect class="BoundingBox" stroke="none" fill="none" x="23387" y="29153" width="301" height="742"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,29154 L 23537,29579"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 23388,29583 L 23521,29882 23528,29890 23536,29894 23546,29890 23553,29883 23686,29583 23687,29579 23687,29577 23686,29571 23682,29564 23677,29561 23671,29559 23403,29559 23397,29561 23391,29564 23388,29571 23387,29577 23387,29579 23388,29583 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id63">
+        <rect class="BoundingBox" stroke="none" fill="none" x="23387" y="32245" width="301" height="823"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,32246 L 23537,32752"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 23388,32756 L 23521,33055 23528,33063 23536,33067 23546,33063 23553,33056 23686,32756 23687,32752 23687,32750 23686,32744 23682,32737 23677,32734 23671,32732 23403,32732 23397,32734 23391,32737 23388,32744 23387,32750 23387,32752 23388,32756 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id64">
+        <rect class="BoundingBox" stroke="none" fill="none" x="9662" y="25352" width="14026" height="670"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 9663,25353 L 23537,25353 23537,25706"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 23388,25710 L 23521,26009 23528,26017 23536,26021 23546,26017 23553,26010 23686,25710 23687,25706 23687,25704 23686,25698 23682,25691 23677,25688 23671,25686 23403,25686 23397,25688 23391,25691 23388,25698 23387,25704 23387,25706 23388,25710 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id65">
+        <rect class="BoundingBox" stroke="none" fill="none" x="15497" y="37010" width="4981" height="730"/>
+        <path fill="rgb(238,238,238)" stroke="none" d="M 16742,37011 L 20476,37011 19231,37738 15498,37738 16742,37011 Z"/>
+        <path fill="none" stroke="rgb(4,6,75)" d="M 16742,37011 L 20476,37011 19231,37738 15498,37738 16742,37011 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="17249" y="37499"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="700" fill="rgb(4,6,75)" stroke="none" style="white-space: pre">str_rsp</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id66">
+        <rect class="BoundingBox" stroke="none" fill="none" x="17834" y="36026" width="302" height="988"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 17980,36027 L 17985,36697"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 17836,36702 L 17971,37000 17978,37009 17986,37012 17996,37008 18002,37001 18133,36700 18135,36696 18135,36694 18133,36688 18130,36681 18125,36678 18118,36676 17851,36678 17845,36680 17839,36683 17836,36690 17835,36696 17835,36698 17836,36702 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id67">
+        <rect class="BoundingBox" stroke="none" fill="none" x="14118" y="35006" width="7724" height="1022"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 17980,36026 L 14119,36026 14119,35007 21840,35007 21840,36026 17980,36026 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 17980,36026 L 14119,36026 14119,35007 21840,35007 21840,36026 17980,36026 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="14396" y="35419"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Duplicate the </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> in a </tspan></tspan><tspan class="TextPosition" x="15028" y="35864"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">new memory location: </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="700" fill="rgb(4,6,75)" stroke="none" style="white-space: pre">str_rsp</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id68">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4457" y="27900" width="4130" height="616"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,28514 L 4458,28514 4458,27901 8585,27901 8585,28514 6522,28514 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,28514 L 4458,28514 4458,27901 8585,27901 8585,28514 6522,28514 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5784" y="28332"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">read </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,128,0)" stroke="none" style="white-space: pre">fd</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="Group">
+       <g class="TextShape">
+        <g id="id69">
+         <rect class="BoundingBox" stroke="none" fill="none" x="8597" y="28067" width="3033" height="697"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8847" y="28539"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">ls_gnl.ln_rd</tspan></tspan></tspan></text>
+        </g>
+       </g>
+       <g class="TextShape">
+        <g id="id70">
+         <rect class="BoundingBox" stroke="none" fill="none" x="8597" y="27564" width="3454" height="697"/>
+         <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8847" y="28036"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">ls_gnl.buff_rd</tspan></tspan></tspan></text>
+        </g>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id71">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6372" y="28514" width="301" height="720"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,28515 L 6522,28918"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6373,28922 L 6506,29221 6513,29229 6521,29233 6531,29229 6538,29222 6671,28922 6672,28918 6672,28916 6671,28910 6667,28903 6662,28900 6656,28898 6388,28898 6382,28900 6376,28903 6373,28910 6372,28916 6372,28918 6373,28922 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id72">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2208" y="29231" width="8629" height="3131"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6522,29232 L 10835,30796 6522,32360 2209,30796 6522,29232 6522,29232 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,29232 L 10835,30796 6522,32360 2209,30796 6522,29232 6522,29232 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="6206" y="30253"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Is </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="4624" y="30698"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">read buffer length</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> </tspan></tspan><tspan class="TextPosition" x="5573" y="31143"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">equal to </tspan></tspan></tspan><tspan class="TextParagraph"><tspan class="TextPosition" x="5362" y="31588"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="700" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">buffer size</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id73">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6389" y="32359" width="302" height="1432"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6522,32360 L 6540,33474"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6391,33480 L 6529,33777 6536,33786 6544,33789 6554,33785 6560,33777 6688,33476 6690,33472 6690,33469 6688,33463 6685,33457 6680,33453 6673,33452 6406,33457 6400,33458 6394,33462 6391,33468 6390,33474 6390,33477 6391,33480 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id74">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11323" y="30132" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="11573" y="30604"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id75">
+        <rect class="BoundingBox" stroke="none" fill="none" x="17830" y="33723" width="5709" height="1286"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 23537,33724 L 23537,34365 17980,34365 17980,34693"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 17831,34697 L 17964,34996 17971,35004 17979,35008 17989,35004 17996,34997 18129,34697 18130,34693 18130,34691 18129,34685 18125,34678 18120,34675 18114,34673 17846,34673 17840,34675 17834,34678 17831,34685 17830,34691 17830,34693 17831,34697 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id76">
+        <rect class="BoundingBox" stroke="none" fill="none" x="11119" y="31955" width="4131" height="1697"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 13184,31956 L 15248,32803 13184,33650 11120,32803 13184,31956 13184,31956 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 13184,31956 L 15248,32803 13184,33650 11120,32803 13184,31956 13184,31956 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="12446" y="32705"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Is read </tspan></tspan><tspan class="TextPosition" x="12552" y="33150"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">valid?</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id77">
+        <rect class="BoundingBox" stroke="none" fill="none" x="10834" y="30795" width="2502" height="1163"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 10835,30796 L 13185,30796 13185,31642"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 13036,31646 L 13169,31945 13176,31953 13184,31957 13194,31953 13201,31946 13334,31646 13335,31642 13335,31640 13334,31634 13330,31627 13325,31624 13319,31622 13051,31622 13045,31624 13039,31627 13036,31634 13035,31640 13035,31642 13036,31646 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id78">
+        <rect class="BoundingBox" stroke="none" fill="none" x="15247" y="32803" width="2884" height="2206"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 15248,32804 L 17980,32804 17980,34693"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 17831,34697 L 17964,34996 17971,35004 17979,35008 17989,35004 17996,34997 18129,34697 18130,34693 18130,34691 18129,34685 18125,34678 18120,34675 18114,34673 17846,34673 17840,34675 17834,34678 17831,34685 17830,34691 17830,34693 17831,34697 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id79">
+        <rect class="BoundingBox" stroke="none" fill="none" x="15700" y="32140" width="925" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15950" y="32612"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(255,0,0)" stroke="none" style="white-space: pre">no</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.CustomShape">
+       <g id="id80">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2041" y="33788" width="9009" height="963"/>
+        <path fill="rgb(221,221,221)" stroke="none" d="M 6545,34749 L 2042,34749 2042,33789 11048,33789 11048,34749 6545,34749 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6545,34749 L 2042,34749 2042,33789 11048,33789 11048,34749 6545,34749 Z"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="2540" y="34394"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Join </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(21,132,102)" stroke="none" style="white-space: pre">response string</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre"> with </tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(52,101,164)" stroke="none" style="white-space: pre">read buffer</tspan><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">.</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ConnectorShape">
+       <g id="id81">
+        <rect class="BoundingBox" stroke="none" fill="none" x="6395" y="32802" width="4728" height="988"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 11121,32803 L 6545,32803 6545,33474"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 6396,33478 L 6529,33777 6536,33785 6544,33789 6554,33785 6561,33778 6694,33478 6695,33474 6695,33472 6694,33466 6690,33459 6685,33456 6679,33454 6411,33454 6405,33456 6399,33459 6396,33466 6395,33472 6395,33474 6396,33478 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id82">
+        <rect class="BoundingBox" stroke="none" fill="none" x="5255" y="32509" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="5505" y="32981"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id83">
+        <rect class="BoundingBox" stroke="none" fill="none" x="8739" y="32097" width="1135" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="8989" y="32569"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(42,96,153)" stroke="none" style="white-space: pre">yes</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id84">
+        <rect class="BoundingBox" stroke="none" fill="none" x="15161" y="32801" width="2611" height="697"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph"><tspan class="TextPosition" x="15411" y="33273"><tspan font-family="Hasklug Nerd Font, monospace" font-size="353px" font-weight="400" fill="rgb(85,48,141)" stroke="none" style="white-space: pre">ln_rd = -1</tspan></tspan></tspan></text>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
